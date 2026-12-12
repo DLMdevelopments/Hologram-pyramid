@@ -1,0 +1,48 @@
+# Demo behaviour script for comportamiento.py (not in the upstream repository, which
+# references behavior/demo1.yaml but never committed it). Format inferred from
+# comportamiento.py: scenes esc_0..esc_N with
+#   expresion: key of cfg/gestos.yaml, ua_extras: extra [AU, intensity, ...] pairs,
+#   intensidad_total: global intensity, tiempo_total: animation time,
+#   tiempo_espera: seconds to wait before the next scene.
+esc_0:
+    expresion: neutra_1
+    ua_extras: []
+    intensidad_total: 1.0
+    tiempo_total: 1.0
+    tiempo_espera: 1.0
+esc_1:
+    expresion: sorpresa_1
+    ua_extras: []
+    intensidad_total: 1.0
+    tiempo_total: 1.0
+    tiempo_espera: 1.0
+esc_2:
+    expresion: miedo_1
+    ua_extras: [51, 3]
+    intensidad_total: 0.8
+    tiempo_total: 1.5
+    tiempo_espera: 1.0
+esc_3:
+    expresion: sorpresa_enc
+    ua_extras: []
+    intensidad_total: 1.0
+    tiempo_total: 1.0
+    tiempo_espera: 1.0
+esc_4:
+    expresion: visema_o
+    ua_extras: []
+    intensidad_total: 1.0
+    tiempo_total: 0.5
+    tiempo_espera: 1.0
+esc_5:
+    expresion: miedo_enc
+    ua_extras: []
+    intensidad_total: 0.5
+    tiempo_total: 1.0
+    tiempo_espera: 1.0
+esc_6:
+    expresion: dormido_1
+    ua_extras: []
+    intensidad_total: 1.0
+    tiempo_total: 2.0
+    tiempo_espera: 1.0
